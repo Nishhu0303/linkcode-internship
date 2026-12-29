@@ -1,0 +1,94 @@
+
+body {
+    background-color: white;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.face {
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    border: 1px solid gray;
+    border-radius: 50%;
+    position: relative;
+}
+
+/* Eyebrows */
+
+.eyebrow {
+    width: 35px;
+    height: 5px;
+    background-color: darkred;
+    border-radius: 50%;
+    position: absolute;
+    top: 30px;
+}
+
+.left {
+    left: 40px;
+}
+
+.right {
+    right: 40px;
+}
+
+/* Eyes */
+
+.eye {
+    width: 35px;
+    height: 50px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+}
+
+.eye.left {
+    left: 40px;
+}
+
+.eye.right {
+    right: 40px;
+}
+
+/* Pupils */
+
+.pupil {
+    width: 18px;
+    height: 18px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+    left: 8px;
+    animation: eyes 2s infinite alternate;
+}
+
+/* Mouth */
+
+.mouth {
+    width: 40px;
+    height: 55px;
+    background-color: darkred;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 25px;
+    left: 80px;
+}
+
+/* Eye Animation */
+
+@keyframes eyes {
+    from {
+        left: 5px;
+    }
+
+    to {
+        left: 12px;
+    }
+}

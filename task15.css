@@ -17,7 +17,7 @@ body {
     position: relative;
 }
 
-/* Eyebrows */
+
 
 .eyebrow {
     width: 35px;
@@ -36,7 +36,6 @@ body {
     right: 40px;
 }
 
-/* Eyes */
 
 .eye {
     width: 35px;
@@ -56,7 +55,7 @@ body {
     right: 40px;
 }
 
-/* Pupils */
+
 
 .pupil {
     width: 18px;
@@ -69,7 +68,6 @@ body {
     animation: eyes 2s infinite alternate;
 }
 
-/* Mouth */
 
 .mouth {
     width: 40px;
@@ -81,7 +79,7 @@ body {
     left: 80px;
 }
 
-/* Eye Animation */
+
 
 @keyframes eyes {
     from {
